@@ -1,0 +1,28 @@
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\LancamentosC#.exe
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\LancamentosC#.deps.json
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\LancamentosC#.runtimeconfig.json
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\LancamentosC#.dll
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\LancamentosC#.pdb
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\System.Data.SqlClient.dll
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Aluno\Desktop\LancamentosC#\bin\Debug\net9.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.csproj.AssemblyReference.cache
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC_.Form1.resources
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.csproj.GenerateResource.cache
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.AssemblyInfoInputs.cache
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.AssemblyInfo.cs
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\Lancamen.48364FFD.Up2Date
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.dll
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\refint\LancamentosC#.dll
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.pdb
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.genruntimeconfig.cache
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\ref\LancamentosC#.dll
+C:\Users\Aluno\Desktop\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC_.Properties.Resources.resources
+C:\Users\pedro\OneDrive\Área de Trabalho\Faculdade\eletiva banco de dados\LancamentosC\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\Faculdade\eletiva banco de dados\LancamentosC\LancamentosC#\obj\Debug\net9.0-windows\refint\LancamentosC#.dll
+C:\Users\pedro\OneDrive\Área de Trabalho\Faculdade\eletiva banco de dados\LancamentosC\LancamentosC#\obj\Debug\net9.0-windows\LancamentosC#.pdb
